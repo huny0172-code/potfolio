@@ -1,0 +1,1 @@
+(()=>{'use strict';const video=document.querySelector('#home video');if(!video)return;video.muted=true;video.loop=true;const fallback=()=>{video.pause();video.style.visibility='hidden'};video.addEventListener('error',fallback);video.querySelector('source')?.addEventListener('error',fallback);try{video.play()?.catch(fallback)}catch(e){fallback()}})();
