@@ -1,0 +1,5 @@
+#Artwork .awesome-img>a:first-child{position:relative;display:block}
+#Artwork .awesome-img>a:first-child>img{object-fit:contain;object-position:center;background:#f5f5f5}
+#Artwork .awesome-img>a:first-child>img.artwork-next{position:absolute;inset:0;opacity:0;transition:opacity 900ms ease;pointer-events:none}
+#Artwork .awesome-img>a:first-child>img.artwork-next.is-visible{opacity:1}
+@media(prefers-reduced-motion:reduce){#Artwork .awesome-img>a:first-child>img.artwork-next{transition:none}}

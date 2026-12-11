@@ -1,0 +1,16 @@
+@font-face{font-family:Inter;src:url('../media/InterVariable.woff2') format('woff2');font-weight:100 900;font-display:swap}
+#home.portfolio-cover{background:#e9d7c6;position:relative;width:100%;min-height:100svh;display:grid;place-items:center;overflow:hidden}
+.cover-stage{position:relative;width:100%;aspect-ratio:16/9;isolation:isolate;container-type:inline-size;color:#283240;font-family:Inter,sans-serif}
+.cover-poster,.cover-video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block}.cover-poster{z-index:0}.cover-video{z-index:1}
+.opening-thought,.opening-title{position:absolute;z-index:10;left:15%;margin:0;color:#283240;pointer-events:none}
+.opening-thought{top:32%;font-size:1.35cqw;font-weight:400;line-height:1.7;letter-spacing:.15em;opacity:0;will-change:opacity,transform}
+.opening-thought span{display:block}
+.opening-title{top:43%;width:57%;font-weight:400}
+.opening-name{display:block;font-size:3.85cqw;font-weight:500;line-height:1.15;letter-spacing:.08em;white-space:nowrap;will-change:opacity,transform}
+.opening-role{display:block;font-size:.94cqw;font-weight:400;letter-spacing:.32em;margin-top:1.15cqw;will-change:opacity,transform}
+.portfolio-cover.is-running .opening-name,.portfolio-cover.is-running .opening-role{opacity:0}
+body:has(.portfolio-cover) header{position:relative;z-index:1000}
+body:has(.portfolio-cover) #sticker:not(.stick){position:relative;background:#ede0d3}
+body:has(.portfolio-cover) #sticker:not(.stick) .main-menu ul.navbar-nav>li>a{color:#283240}
+@media(max-width:767px){#home.portfolio-cover{min-height:85svh}.cover-stage{width:100%}.opening-thought{font-size:2cqw;top:28%;letter-spacing:.08em}.opening-name{font-size:4.1cqw}.opening-role{font-size:1.6cqw;margin-top:1.5cqw;letter-spacing:.18em}}
+@media(prefers-reduced-motion:reduce){.opening-thought{display:none}.opening-name,.opening-role{transform:none!important}}

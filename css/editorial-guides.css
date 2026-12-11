@@ -1,0 +1,8 @@
+@font-face{font-family:Inter;src:url('../media/InterVariable.woff2') format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:Pretendard;src:url('../media/PretendardVariable.woff2') format('woff2');font-weight:100 900;font-display:swap}
+body{background:#f6f3ee;color:#283240;font-family:Inter,Pretendard,sans-serif}
+body>header{box-sizing:border-box;padding:36px 24px;gap:24px;border-bottom:1px solid #d8d3cb;margin-bottom:44px;align-items:center}
+header h1,header>span{font-size:14px;font-weight:500;letter-spacing:.06em}header a,footer a{font-size:12px;text-decoration:none;border-bottom:1px solid #b9b1a6;padding-bottom:5px;color:inherit}
+main figure{margin:0 0 40px}main img{height:auto}body>footer{padding:36px 24px;border-top:1px solid #d8d3cb;font-size:12px}
+body:has(#viewport)>header{margin:0;padding:18px 24px}body:has(#viewport) nav{border-top:1px solid #d8d3cb;padding:16px}body:has(#viewport) button{border-radius:2px;background:transparent;border-color:#b9b1a6;color:#283240}
+@media(max-width:600px){body>header{padding:24px 16px;gap:12px;margin-bottom:24px}header h1,header>span{font-size:11px}header a{font-size:11px}main figure{margin-bottom:20px}}

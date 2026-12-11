@@ -1,0 +1,6 @@
+/* Keep the template's three equal desktop columns; avoid fractional width wrapping. */
+#Artwork .awesome-project-content{width:100%;clear:both}
+@media(min-width:768px){
+ #Artwork .awesome-project-content>.col-md-4{width:calc(100% / 3 - .1px)}
+}
+#Artwork .awesome-img>a:first-child{height:auto;aspect-ratio:5/4}

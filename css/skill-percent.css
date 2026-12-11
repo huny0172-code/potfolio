@@ -1,0 +1,8 @@
+#skill .skill-percent{display:grid;grid-template-columns:1fr;gap:28px}
+#skill .skill-percent .tool-item{display:block;min-width:0}
+#skill .skill-percent .tool-label{display:flex;justify-content:space-between;align-items:baseline;gap:20px;margin-bottom:12px}
+#skill .skill-percent h3{font-size:17px;font-weight:500;line-height:1.5;margin:0;color:#29272B}
+#skill .skill-percent .tool-number{font-size:15px;color:#77727A;font-variant-numeric:tabular-nums}
+#skill .skill-percent .tool-track{height:4px;background:#c9c3ce;overflow:hidden}
+#skill .skill-percent .tool-track>span{display:block;height:100%;background:#81758e}
+@media(max-width:767px){#skill .skill-percent{gap:25px}#skill .skill-percent h3{font-size:16px}}

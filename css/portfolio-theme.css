@@ -1,0 +1,43 @@
+:root{--paper:#f6f3ee;--ink:#283240;--muted:#72716e;--line:#d9d5ce;--accent:#91785e}
+body{background:var(--paper);color:var(--ink);font-family:Inter,'Pretendard','Malgun Gothic',sans-serif;line-height:1.85}
+h1,h2,h3,h4,h5,h6{font-family:Inter,'Pretendard','Malgun Gothic',sans-serif;color:var(--ink)}
+p{color:#62646a}a{color:var(--ink)}a:hover{color:var(--accent)}::selection{background:#dfd2c3;color:var(--ink)}
+body:has(.portfolio-cover) #sticker:not(.stick),#sticker.header-area.stick{background:rgba(246,243,238,.97);border-bottom:1px solid var(--line);box-shadow:none}
+.navbar-brand.sticky-logo,.stick .navbar-brand.sticky-logo{height:auto;padding:25px 0;font-size:17px;font-weight:600;letter-spacing:.12em;color:var(--ink);line-height:28px}
+.main-menu ul.navbar-nav>li>a,.stick .main-menu ul.navbar-nav>li>a{color:var(--ink)!important;font-size:12px;font-weight:500;letter-spacing:.04em}
+.main-menu ul.navbar-nav>li.active>a,.main-menu ul.navbar-nav>li>a:hover{color:var(--accent)!important}
+.main-menu ul.navbar-nav li.active a::after,.stick .main-menu ul.navbar-nav li.active a::after{border-color:var(--accent)}
+.navbar-default .navbar-toggle .icon-bar{background:var(--ink)}
+#branding,#resume{background:var(--paper)}#Artwork{background:#fffefd}#about{background:#eae6df}
+.area-padding{padding:100px 0}
+#branding,#Artwork,#about,#resume,#skill,#contact{scroll-margin-top:80px}
+.section-headline{text-align:left;border-top:1px solid var(--line);padding-top:28px;margin-bottom:44px}
+.section-headline h2,.section-headline.services-head>h2{font-size:clamp(32px,4vw,52px);line-height:1.15;letter-spacing:-.045em;font-weight:500;margin:0;text-transform:none}
+.section-headline h2::after{display:none}
+.section-kicker{display:block;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:16px}
+#branding .luni-brand-image{background:#e9e3da}
+#branding .sec-head{font-size:15px;letter-spacing:.025em;font-weight:600;margin-top:4px}
+#branding .luni-brand-copy p{font-size:13px;line-height:1.85}
+.brand_link a{border:1px solid #b9b4ab;border-radius:2px;color:var(--ink);font-size:11px;letter-spacing:.04em;background:transparent;padding:8px 18px}
+.brand_link a:hover{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.project-menu{text-align:left;margin-bottom:28px}.project-menu li a{border-color:var(--line);border-radius:2px;color:var(--muted);background:transparent;font-size:11px}
+.project-menu li a.active,.project-menu li a:hover{background:var(--ink)!important;border-color:var(--ink)!important;color:var(--paper)!important}
+.awesome-img>a::after{background:rgba(40,50,64,.65)}
+#about .sec-head{font-size:12px;letter-spacing:.16em;margin-bottom:24px}
+#about .single-well p{font-size:16px;line-height:1.95}#about .single-well ul li{line-height:2.15;font-size:13px;color:#62646a}#about .single-well ul li i{color:var(--accent)}
+#resume .single-services{padding:24px 12px 30px;border-top:1px solid var(--line)}
+#resume .single-services h4{font-size:20px;letter-spacing:-.025em}#resume .single-services p{font-size:13px;line-height:1.8}
+.services-icon{color:var(--ink)}.services-details:hover h4,.services-details:hover .services-icon{color:var(--accent)}
+#skill{padding:0;background:var(--ink)}#skill .our-skill-area{background:var(--ink);display:block!important}#skill .test-overly{display:none}
+#skill .section-headline{max-width:1140px;margin:0 auto 45px;padding:30px 0 0;border-color:#58616b}
+#skill .section-headline h2{padding-top:0!important;color:var(--paper)!important}#skill .section-kicker{color:#b9b8b3}
+#skill .our-skill-area>.row{margin:0;padding-top:70px}#skill .progress-h4{font-size:16px;font-weight:400;letter-spacing:.02em;color:var(--paper)}
+#skill .skill-bg{padding:15px 0 70px}#skill .knob{color:var(--paper)!important}
+#contact{background:#e8e2d9}#contact .contact-overly{display:none}#contact .contact-inner{background:none}
+.contact-statement{max-width:780px;margin:0;font-size:clamp(26px,4vw,46px);line-height:1.55;letter-spacing:-.045em;color:var(--ink)}
+.contact-signature{margin-top:28px;font-size:12px;letter-spacing:.16em;color:var(--muted)}
+.contact-links{display:flex;flex-wrap:wrap;gap:20px 48px;margin-top:36px}.contact-links a{font-size:18px;border-bottom:1px solid #b7afa4;padding-bottom:8px}.contact-links a span{margin-left:20px}
+.footer-area-bottom{background:#e8e2d9;border-top:1px solid #d1c9be;padding:28px 0}.copyright p{font-size:11px;color:var(--muted);margin:0}.credits{font-size:10px;color:#85817b;margin-top:4px}
+.back-to-top,.back-to-top:focus{background:var(--ink);border-radius:0}.back-to-top:hover{background:var(--accent)}
+@media(max-width:1199px){#skill .section-headline{margin-left:30px;margin-right:30px}}
+@media(max-width:767px){.area-padding{padding:65px 0}.section-headline{margin-bottom:30px;padding-top:20px}.navbar-brand.sticky-logo,.stick .navbar-brand.sticky-logo{font-size:14px;padding:16px 15px}.navbar-collapse{background:var(--paper)}#about .single-well{margin-bottom:25px}#skill .section-headline{margin-left:15px;margin-right:15px}.project-menu li a{margin:3px}.contact-statement{font-size:28px}}

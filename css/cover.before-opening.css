@@ -1,0 +1,29 @@
+@font-face{font-family:Inter;src:url('../media/InterVariable.woff2') format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:Pretendard;src:url('../media/PretendardVariable.woff2') format('woff2');font-weight:100 900;font-display:swap}
+#home.portfolio-cover{background:#e9d7c6;position:relative;width:100%;min-height:100svh;display:grid;place-items:center;overflow:hidden}
+.cover-stage{position:relative;width:100%;aspect-ratio:16/9;color:#283240;font-family:Inter,Pretendard,sans-serif;container-type:inline-size}
+.cover-poster,.cover-video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block}
+.cover-copy{position:absolute;z-index:2;opacity:1;transition:opacity 1s ease;font-weight:400;line-height:1.4}
+.portfolio-cover.is-playing .cover-copy{opacity:0}
+.cover-role{left:10%;top:7.5%;font-size:1.25cqw;letter-spacing:.16em}
+.cover-year{right:14.7%;top:7%;font-size:1.25cqw;letter-spacing:.3em}
+.cover-intro{left:7.5%;bottom:8.3%;font-family:Pretendard,sans-serif}
+.cover-intro strong{font-size:2.3cqw;font-weight:700}.cover-intro span{font-size:1.6cqw;margin-left:1.7cqw}
+.cover-intro p{font-size:1.25cqw;margin:1cqw 0 0;color:#283240}
+.cover-fields{right:5.8%;bottom:8.3%;font-size:1.05cqw;white-space:nowrap}.cover-fields span{margin:0 1.2cqw}
+body:has(.portfolio-cover) header{position:relative;z-index:1000}
+body:has(.portfolio-cover) #sticker:not(.stick){position:relative;background:#ede0d3}
+body:has(.portfolio-cover) #sticker:not(.stick) .main-menu ul.navbar-nav>li>a{color:#283240}
+@media(max-width:767px){#home.portfolio-cover{min-height:85svh;padding:110px 0 140px}.cover-role,.cover-year{font-size:12px;top:-70px}.cover-role{left:6%}.cover-year{right:6%}.cover-intro{left:6%;bottom:-90px;right:6%}.cover-intro strong{font-size:25px}.cover-intro span{font-size:17px;margin-left:14px}.cover-intro p{font-size:13px;margin-top:10px;max-width:290px}.cover-fields{left:6%;right:auto;bottom:-125px;font-size:10px}.cover-fields span{margin:0 6px}}
+@media(prefers-reduced-motion:reduce){.cover-copy{transition:none}}
+/* Figma typography and explicit stacking */
+.cover-stage{isolation:isolate}.cover-poster{z-index:0}.cover-video{z-index:1}
+.cover-copy{z-index:10;color:#283240;transition:opacity 1.5s ease;visibility:visible}
+.portfolio-cover.copy-visible .cover-copy{opacity:1!important}
+.cover-role{font-size:1.145833333cqw;font-weight:500;letter-spacing:.18em}
+.cover-year{font-size:1.145833333cqw;font-weight:400;letter-spacing:.25em}
+.cover-intro strong{font-size:2.291666667cqw;font-weight:700}
+.cover-intro span{font-size:1.5625cqw;font-weight:300}
+.cover-intro p{font-size:1.197916667cqw;font-weight:400}
+.cover-fields{font-size:1.041666667cqw;letter-spacing:.03em;font-weight:400}
+@media(max-width:767px){.cover-role,.cover-year{font-size:12px}.cover-intro strong{font-size:25px}.cover-intro span{font-size:17px}.cover-intro p{font-size:13px}.cover-fields{font-size:10px}}

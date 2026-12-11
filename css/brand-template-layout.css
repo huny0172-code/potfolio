@@ -1,0 +1,14 @@
+/* Restore Bootstrap template card layout without changing artwork or links. */
+#branding .luni-brand-grid{display:flex;flex-wrap:wrap;align-items:stretch;gap:0;margin-left:-15px;margin-right:-15px;counter-reset:none}
+#branding .luni-brand-card,#branding .luni-brand-card:nth-child(2),#branding .luni-brand-card:nth-child(4){display:flex;width:25%;padding:0 15px;margin:0 0 30px;min-width:0}
+#branding .luni-brand-card>.well-left{display:flex;flex-direction:column;width:100%}
+#branding .luni-brand-image{width:100%;aspect-ratio:842/595;margin-bottom:12px;overflow:hidden}
+#branding .luni-brand-image img{display:block;width:100%;height:100%;object-fit:contain;object-position:center}
+#branding .luni-brand-copy{display:flex;flex-direction:column;flex:1;padding:0}
+#branding .luni-brand-copy::before{display:none}
+#branding .sec-head{font-size:15px;line-height:1.4;margin:0 0 12px}
+#branding .luni-brand-copy p{font-size:13px;line-height:1.85;max-width:none}
+#branding .luni-brand-copy .brand_link{margin-top:auto;padding-top:8px}
+@media(min-width:768px) and (max-width:991px){#branding .luni-brand-card,#branding .luni-brand-card:nth-child(2),#branding .luni-brand-card:nth-child(4){width:50%}}
+@media(max-width:767px){#branding .luni-brand-card,#branding .luni-brand-card:nth-child(2),#branding .luni-brand-card:nth-child(4){width:100%}}
+#branding .luni-brand-grid::before,#branding .luni-brand-grid::after{display:none}

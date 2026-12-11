@@ -1,0 +1,8 @@
+#branding .luni-brand-grid{display:flex;flex-wrap:wrap}
+#branding .luni-brand-card{display:flex;margin-bottom:30px}
+#branding .luni-brand-card>.well-left{display:flex;flex-direction:column;width:100%}
+#branding .luni-brand-image{aspect-ratio:842/595;background:#f4f1ed;overflow:hidden;margin-bottom:12px}
+#branding .luni-brand-image img{display:block;width:100%;height:100%;object-fit:contain;object-position:center}
+#branding .luni-brand-copy{display:flex;flex-direction:column;flex:1}
+#branding .luni-brand-copy .brand_link{margin-top:auto;padding-top:8px}
+#branding .luni-brand-copy .sec-head{margin-top:0}
